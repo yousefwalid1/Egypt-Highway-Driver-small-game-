@@ -1,0 +1,6 @@
+{
+  "name": "Egypt Highway Driver",
+  "description": "3D browser-based driving game inspired by iconic Egyptian highways featuring 4-wheel raycast suspension physics, procedural Arabic/English signage, traffic AI, fuel stations, toll gates, and garage customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
